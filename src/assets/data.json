@@ -1,0 +1,14 @@
+{
+  "my-react-app": {
+    "public": "public",
+    "src": {
+      "assets": {
+        "data.json": "data.json",
+        "react.svg": "react.svg"
+      },
+      "App.css": "App.css",
+      "App.tsx": "App.tsx"
+    },
+    "file": "file"
+  }
+}
